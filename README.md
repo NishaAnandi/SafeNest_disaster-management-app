@@ -127,21 +127,7 @@ Project
 │     ├─ server.js
 │     └─ uploads
 │        ├─ aadhaar
-│        │  ├─ 1774539761830-Resume.pdf
-│        │  ├─ 1774540539331-Resume.pdf
-│        │  ├─ 1774540954242-Resume.pdf
-│        │  ├─ 1774542911354-Resume.pdf
-│        │  ├─ 1774542918338-Resume.pdf
-│        │  ├─ 1774543845661-Resume.pdf
-│        │  └─ 1774552906412-Resume.pdf
 │        └─ photos
-│           ├─ 1774539761829-image_(35).png
-│           ├─ 1774540539326-image_(35).png
-│           ├─ 1774540954239-image_(35).png
-│           ├─ 1774542911351-image_(35).png
-│           ├─ 1774542918338-image_(35).png
-│           ├─ 1774543845552-Screenshot_2025-08-17_094409.png
-│           └─ 1774552906410-107.png
 └─ safenest.zip
 
 ```
