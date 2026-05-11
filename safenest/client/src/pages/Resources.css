@@ -1,0 +1,12 @@
+/* File: client/src/pages/Resources.css */
+.res-hero { text-align: center; padding: 6rem 2rem; background: var(--bg-secondary); }
+.res-search-bar { max-width: 500px; margin: 2rem auto; background: white; padding: 1rem; border-radius: 50px; display: flex; align-items: center; gap: 1rem; box-shadow: var(--shadow-md); }
+.res-search-bar input { border: none; outline: none; width: 100%; font-size: 1rem; }
+.res-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; max-width: 1200px; margin: -3rem auto 4rem; padding: 0 2rem; }
+.res-card { overflow: hidden; border-radius: 24px; transition: transform 0.3s; border: 1px solid var(--border-color); }
+.res-card:hover { transform: translateY(-10px); }
+.res-img { height: 200px; background-size: cover; background-position: center; }
+.res-info { padding: 1.5rem; background: white; }
+.res-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 1rem; }
+.btn-req { background: var(--accent-blue); color: white; border: none; padding: 0.6rem; border-radius: 10px; cursor: pointer; }
+.btn-don { border: 2px solid var(--accent-blue); color: var(--accent-blue); background: none; padding: 0.6rem; border-radius: 10px; cursor: pointer; font-weight: 600; }

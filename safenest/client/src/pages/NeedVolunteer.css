@@ -1,0 +1,202 @@
+/* File: client/src/pages/NeedVolunteer.css */
+
+/* Container & Layout */
+.need-vol-page {
+  padding-top: 80px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.vol-list-container { 
+  max-width: 1000px; 
+  margin: 40px auto; 
+  padding: 0 2rem; 
+}
+
+.vol-list-container h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.vol-list-grid { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 1.5rem; 
+  margin-top: 2rem; 
+}
+
+/* Card Styling */
+.vol-card { 
+  display: flex; 
+  align-items: center; 
+  gap: 2rem; 
+  padding: 1.5rem; 
+  background: rgba(255, 255, 255, 0.8); 
+  backdrop-filter: blur(10px);
+  border-radius: 20px; 
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.vol-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-blue);
+}
+
+/* Profile Photo */
+.vol-pfp { 
+  width: 110px; 
+  height: 110px; 
+  border-radius: 50%; 
+  background-size: cover; 
+  background-position: center; 
+  border: 3px solid #38a169; 
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.pfp-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf2f7;
+  color: #718096;
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+/* Details Section */
+.vol-details {
+  flex: 1;
+}
+
+.vol-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+
+.vol-header h4 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.verified-icon { 
+  color: #4299e1; 
+  font-size: 1.1rem; 
+  margin-left: 5px;
+}
+
+.vol-loc {
+  color: #718096;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 0.8rem;
+}
+
+/* Status Indicator */
+.status-indicator {
+  font-size: 0.75rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-indicator.online {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.status-indicator.offline {
+  background: #edf2f7;
+  color: #4a5568;
+}
+
+/* Skills Badges - THE FIX */
+.vol-areas { 
+  display: flex; 
+  flex-wrap: wrap;
+  gap: 0.6rem; 
+  margin: 1rem 0; 
+}
+
+.skill-badge { 
+  font-size: 0.8rem; 
+  background: #f0fff4; 
+  border: 1px solid #c6f6d5;
+  padding: 0.4rem 1rem; 
+  border-radius: 8px; 
+  color: #2f855a; 
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.skill-badge:hover {
+  background: #c6f6d5;
+}
+
+.skill-badge-empty {
+  color: #a0aec0;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* Contact Box */
+.vol-contact-box {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #edf2f7;
+}
+
+.phone-icon-green {
+  color: #38a169;
+  font-size: 1.2rem;
+}
+
+.phone-link-text {
+  color: #2d3748;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  transition: color 0.2s ease;
+}
+
+.phone-link-text:hover {
+  color: #38a169;
+  text-decoration: underline;
+}
+
+/* Responsive Logic */
+@media (max-width: 650px) {
+  .vol-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .vol-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .vol-contact-box {
+    justify-content: center;
+  }
+  
+  .vol-areas {
+    justify-content: center;
+  }
+}

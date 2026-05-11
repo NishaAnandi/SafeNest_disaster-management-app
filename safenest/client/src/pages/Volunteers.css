@@ -1,0 +1,129 @@
+/* File: client/src/pages/Volunteers.css */
+.volunteers-page {
+  padding-top: 80px;
+  background-color: var(--bg-primary);
+}
+
+.vol-hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.vol-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.vol-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.vol-hero p {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.vol-options-container {
+  max-width: 1200px;
+  margin: -4rem auto 6rem;
+  padding: 0 2rem;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.glass-v {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  padding: 3.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-v:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.option-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 2rem;
+  font-size: 2.5rem;
+}
+
+.blue-tint { background: #e3f2fd; color: #1e88e5; }
+.green-tint { background: #e8f5e9; color: #43a047; }
+
+.option-card h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.option-card p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.option-features {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.option-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.vol-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  border-radius: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.blue-btn { background: #1e88e5; color: white; }
+.green-btn { background: #43a047; color: white; }
+
+.vol-cta-btn:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 968px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+    margin-top: 2rem;
+  }
+  .vol-options-container {
+    margin-top: 0;
+  }
+}

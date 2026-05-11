@@ -1,0 +1,187 @@
+.resource-card {
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.resource-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.resource-type {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.resource-type.medicines {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.resource-type.food {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.resource-type.water {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.resource-type.clothes {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.resource-type.blankets {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.resource-type.hygiene-kits {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.urgency-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.urgency-badge.critical {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.urgency-badge.high {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+.urgency-badge.medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.urgency-badge.low {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.resource-body {
+  margin-bottom: 1rem;
+}
+
+.resource-description {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.resource-quantity {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.resource-quantity strong {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.resource-footer {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.resource-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.meta-item svg {
+  color: var(--accent-blue);
+}
+
+.resource-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.status-badge.in-progress {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.status-badge.fulfilled {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.status-badge.cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.fulfill-btn {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fulfill-btn:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-md);
+}

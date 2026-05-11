@@ -1,0 +1,22 @@
+# Node dependencies (both client & server)
+node_modules/
+**/node_modules/
+
+# Build folders
+build/
+dist/
+**/build/
+**/dist/
+
+# Environment variables
+.env
+**/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
